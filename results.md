@@ -1,4 +1,4 @@
-#when compiled, outputs
+# when compiled, outputs
 
 Hi
 
