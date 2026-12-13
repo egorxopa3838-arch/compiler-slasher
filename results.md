@@ -1,7 +1,6 @@
-** when compiled, outputs
+#when compiled, outputs
 
 Hi
 
-—: compiler: clang slasher.c -o slasher
-—: ./slasher using.sl
-**
+*—: compiler: clang slasher.c -o slasher*
+*—: ./slasher using.sl*
